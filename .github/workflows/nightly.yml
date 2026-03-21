@@ -1,6 +1,9 @@
 name: Publish Nightly Docker Image
 
 on:
+  schedule:
+    # Daily at 02:00 UTC (GitHub Actions cron uses UTC only)
+    - cron: '0 2 * * *'
   push:
     branches: [ master ]
   workflow_dispatch:

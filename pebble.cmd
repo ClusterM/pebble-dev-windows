@@ -1,6 +1,6 @@
 @echo off
 
-SET IMAGE=clustermeerkat/pebble-dev-windows:1.1
+SET IMAGE=clustermeerkat/pebble-dev-windows:1.2
 
 rem Maximum inactivity time in minutes
 SET STOP_AFTER=30
